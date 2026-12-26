@@ -2,7 +2,7 @@
 
 An interactive 3D space explorer you control with your hand, right in the browser.
 
-**Live demo:** https://paul-discovery-technologies.netlify.app/
+**Live demo:** https://paulo-solar.netlify.app/
 
 ## Features
 
@@ -57,7 +57,11 @@ Hand tracking runs in your browser. The app does not upload your video.
 
 Sizes and distances are not to scale.
 
+---
+
 ## Author
 
-**Emakpor Paul** · [@Emakporpaul](https://github.com/Emakporpaul)
+**Paul Emakpor**
 AI/ML Engineer · Computer Vision · MLOps
+
+---

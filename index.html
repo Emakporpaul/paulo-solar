@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulo Solar</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{
+"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<button id="sound">🔇 Sound off</button>
+<aside>
+  <h1 id="title"></h1>
+  <p class="sub">Not to scale · open your hand to pull it apart</p>
+  <nav id="models"></nav>
+  <button id="tour">Start tour</button>
+  <div class="stat">Gesture <span id="gesture">None</span></div>
+  <div class="stat">Hand openness <span id="openText">0%</span></div>
+  <div class="bar"><i id="openBar"></i></div>
+  <div class="stat">Exploded view <span id="explodeText">0%</span></div>
+  <div class="bar"><i id="explodeBar"></i></div>
+  <div id="info" aria-live="polite"></div>
+  <ul class="help"><li>✋ Open: expand</li><li>✊ Fist: assemble</li><li>🔄 Tilt: rotate</li><li>☝️ Point: inspect</li><li>🤏 Pinch: focus</li><li>✌️ Peace: next</li><li>🙌 Two hands: zoom</li><li>⌨️ 1–5: jump</li><li>🎬 T: tour</li><li>🎵 M: music</li></ul>
+</aside>
+<div id="dock"><button id="prev" aria-label="Previous world">◀</button><span>Explode</span><input id="explode" type="range" min="0" max="100" value="0" aria-label="Explode"><button id="next" aria-label="Next world">▶</button></div>
+<div id="labels"></div>
+<div id="caption"></div>
+<video id="video" playsinline muted></video>
+<div id="cursor"></div>
+<div id="intro">
+  <h2>Paulo Solar</h2>
+  <p>Hold planets, galaxies and a black hole in your hand. Your video stays in your browser.</p>
+  <div class="row"><button id="withCam" class="main">Start with camera</button><button id="noCam">Use mouse</button></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
